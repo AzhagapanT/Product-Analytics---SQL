@@ -1,0 +1,501 @@
+user_id,signup_date,plan_type,region,age,segment
+1,03/07/2024,Pro,Asia,36,SMB
+2,02/11/2024,Enterprise,North America,28,Mid-Market
+3,04/01/2025,Free,North America,52,SMB
+4,03/04/2025,Pro,South America,39,Mid-Market
+5,02/10/2024,Pro,Asia,32,Enterprise
+6,11/04/2025,Enterprise,North America,47,Enterprise
+7,07/10/2024,Free,South America,48,Mid-Market
+8,03/01/2025,Free,Asia,32,Enterprise
+9,04/01/2025,Pro,South America,54,Mid-Market
+10,15/12/2024,Basic,Europe,25,Enterprise
+11,03/02/2025,Pro,North America,37,SMB
+12,02/08/2024,Pro,Europe,24,Enterprise
+13,04/08/2024,Pro,Asia,44,SMB
+14,01/10/2024,Pro,Europe,21,Enterprise
+15,12/06/2024,Enterprise,Europe,29,SMB
+16,30/05/2024,Free,Asia,49,Enterprise
+17,20/07/2024,Enterprise,South America,24,SMB
+18,21/02/2025,Enterprise,Europe,52,Mid-Market
+19,19/02/2025,Enterprise,South America,20,Mid-Market
+20,15/10/2024,Pro,Europe,37,SMB
+21,17/06/2024,Basic,South America,51,Enterprise
+22,17/11/2024,Free,Asia,30,SMB
+23,21/05/2024,Basic,Europe,40,Enterprise
+24,23/02/2025,Enterprise,Asia,45,Mid-Market
+25,07/07/2024,Enterprise,Europe,44,Enterprise
+26,23/11/2024,Basic,Asia,41,Mid-Market
+27,16/09/2024,Basic,Asia,46,Enterprise
+28,03/11/2024,Basic,Europe,32,Enterprise
+29,02/12/2024,Enterprise,Europe,52,Enterprise
+30,11/06/2024,Enterprise,Europe,53,SMB
+31,16/09/2024,Free,North America,54,SMB
+32,02/01/2025,Free,South America,20,Mid-Market
+33,06/12/2024,Enterprise,North America,40,Mid-Market
+34,25/08/2024,Basic,North America,25,SMB
+35,13/12/2024,Basic,Asia,47,Mid-Market
+36,06/12/2024,Free,Europe,36,SMB
+37,17/01/2025,Enterprise,South America,24,Enterprise
+38,21/03/2025,Free,Asia,50,Mid-Market
+39,14/04/2025,Free,North America,24,Mid-Market
+40,14/10/2024,Pro,Europe,57,SMB
+41,31/07/2024,Pro,Asia,22,Mid-Market
+42,24/06/2024,Pro,Europe,42,Mid-Market
+43,24/08/2024,Basic,Asia,56,Enterprise
+44,03/02/2025,Enterprise,Europe,56,Mid-Market
+45,07/09/2024,Enterprise,North America,29,Enterprise
+46,10/11/2024,Enterprise,South America,29,SMB
+47,07/04/2025,Enterprise,North America,38,Mid-Market
+48,01/02/2025,Pro,South America,36,Enterprise
+49,25/12/2024,Basic,Europe,40,SMB
+50,24/05/2024,Basic,Asia,33,Mid-Market
+51,23/08/2024,Pro,North America,28,SMB
+52,05/01/2025,Basic,South America,20,Mid-Market
+53,06/04/2025,Pro,North America,32,SMB
+54,08/02/2025,Enterprise,South America,23,SMB
+55,09/09/2024,Pro,North America,20,Enterprise
+56,19/02/2025,Enterprise,South America,59,SMB
+57,19/08/2024,Enterprise,South America,51,Mid-Market
+58,13/12/2024,Free,Europe,53,Mid-Market
+59,26/05/2024,Pro,South America,47,Enterprise
+60,20/06/2024,Free,Europe,50,Mid-Market
+61,25/06/2024,Pro,South America,27,Mid-Market
+62,09/11/2024,Pro,Asia,58,Mid-Market
+63,04/10/2024,Free,Asia,45,SMB
+64,26/11/2024,Free,Asia,53,SMB
+65,28/10/2024,Pro,South America,22,Mid-Market
+66,27/08/2024,Basic,Europe,31,Enterprise
+67,04/04/2025,Enterprise,Europe,20,SMB
+68,28/06/2024,Free,South America,24,Enterprise
+69,03/06/2024,Enterprise,Asia,49,Mid-Market
+70,23/01/2025,Basic,Asia,49,Mid-Market
+71,12/04/2025,Basic,Europe,36,SMB
+72,25/02/2025,Basic,Asia,42,Mid-Market
+73,24/09/2024,Free,North America,34,SMB
+74,22/03/2025,Basic,Europe,56,Mid-Market
+75,28/06/2024,Free,Asia,40,Mid-Market
+76,28/05/2024,Basic,Europe,33,SMB
+77,26/02/2025,Enterprise,North America,21,SMB
+78,26/12/2024,Enterprise,Europe,30,SMB
+79,11/06/2024,Pro,Europe,58,Mid-Market
+80,12/07/2024,Enterprise,Europe,57,Mid-Market
+81,07/11/2024,Pro,Europe,53,Enterprise
+82,09/08/2024,Enterprise,North America,57,SMB
+83,07/10/2024,Free,South America,53,Mid-Market
+84,25/11/2024,Enterprise,Europe,37,Mid-Market
+85,18/02/2025,Pro,Europe,49,SMB
+86,10/01/2025,Pro,Asia,34,Enterprise
+87,24/02/2025,Basic,Europe,46,SMB
+88,21/04/2025,Free,Asia,53,Enterprise
+89,30/12/2024,Enterprise,South America,57,Mid-Market
+90,15/01/2025,Basic,North America,52,Enterprise
+91,30/07/2024,Enterprise,North America,43,Mid-Market
+92,06/10/2024,Enterprise,South America,34,SMB
+93,05/04/2025,Basic,North America,49,SMB
+94,05/06/2024,Basic,South America,36,SMB
+95,21/03/2025,Basic,South America,24,Enterprise
+96,02/01/2025,Basic,South America,48,Mid-Market
+97,08/12/2024,Basic,North America,23,SMB
+98,18/03/2025,Enterprise,Asia,29,SMB
+99,18/09/2024,Basic,South America,36,Mid-Market
+100,20/11/2024,Free,Europe,29,SMB
+101,09/12/2024,Pro,North America,36,Mid-Market
+102,26/11/2024,Basic,South America,39,Mid-Market
+103,22/06/2024,Basic,South America,43,Mid-Market
+104,24/03/2025,Enterprise,Europe,24,Mid-Market
+105,16/01/2025,Basic,Asia,53,Mid-Market
+106,07/07/2024,Basic,Asia,25,Enterprise
+107,26/06/2024,Basic,Asia,21,SMB
+108,11/03/2025,Enterprise,South America,32,Enterprise
+109,18/06/2024,Basic,South America,30,SMB
+110,07/10/2024,Pro,South America,42,Enterprise
+111,31/01/2025,Enterprise,North America,35,Mid-Market
+112,05/12/2024,Pro,Europe,50,SMB
+113,08/03/2025,Enterprise,South America,30,SMB
+114,03/07/2024,Basic,Europe,35,Enterprise
+115,22/06/2024,Pro,Europe,27,Enterprise
+116,04/08/2024,Enterprise,Asia,23,SMB
+117,12/09/2024,Free,North America,59,Enterprise
+118,21/09/2024,Basic,South America,23,Enterprise
+119,22/07/2024,Enterprise,Asia,44,Enterprise
+120,15/11/2024,Free,Asia,22,Mid-Market
+121,08/01/2025,Enterprise,South America,51,Mid-Market
+122,11/03/2025,Free,Europe,22,Enterprise
+123,11/08/2024,Basic,Asia,46,Enterprise
+124,24/12/2024,Pro,Europe,48,Mid-Market
+125,07/03/2025,Free,North America,51,Mid-Market
+126,17/07/2024,Enterprise,Europe,38,SMB
+127,13/07/2024,Basic,North America,40,SMB
+128,14/12/2024,Free,Europe,24,Mid-Market
+129,22/10/2024,Enterprise,Asia,37,Enterprise
+130,13/11/2024,Enterprise,Asia,47,Enterprise
+131,21/06/2024,Enterprise,North America,41,Enterprise
+132,01/02/2025,Free,South America,40,Enterprise
+133,29/10/2024,Free,North America,25,SMB
+134,04/10/2024,Free,North America,20,Mid-Market
+135,22/12/2024,Pro,Europe,24,Enterprise
+136,21/09/2024,Free,Europe,31,SMB
+137,24/02/2025,Free,North America,45,Enterprise
+138,03/11/2024,Free,Asia,53,Mid-Market
+139,31/03/2025,Pro,Europe,33,SMB
+140,02/11/2024,Free,South America,45,Mid-Market
+141,04/10/2024,Enterprise,Europe,46,Mid-Market
+142,02/03/2025,Free,Europe,28,SMB
+143,16/02/2025,Enterprise,South America,45,SMB
+144,19/10/2024,Enterprise,North America,41,SMB
+145,30/09/2024,Enterprise,South America,49,SMB
+146,06/04/2025,Pro,North America,36,SMB
+147,10/08/2024,Pro,North America,45,SMB
+148,26/06/2024,Pro,North America,55,SMB
+149,18/04/2025,Free,South America,20,Enterprise
+150,29/11/2024,Enterprise,North America,27,Mid-Market
+151,11/06/2024,Pro,Asia,54,SMB
+152,16/12/2024,Pro,South America,34,Enterprise
+153,12/10/2024,Free,Asia,41,Enterprise
+154,13/01/2025,Pro,North America,33,Enterprise
+155,08/10/2024,Free,Europe,45,Mid-Market
+156,14/04/2025,Basic,North America,47,SMB
+157,30/05/2024,Pro,Asia,42,Enterprise
+158,25/10/2024,Basic,Asia,33,Mid-Market
+159,26/01/2025,Free,South America,43,Mid-Market
+160,03/10/2024,Enterprise,Europe,21,Mid-Market
+161,12/02/2025,Pro,South America,45,Enterprise
+162,25/11/2024,Free,Asia,33,SMB
+163,07/08/2024,Enterprise,North America,26,Enterprise
+164,05/04/2025,Enterprise,Europe,22,Enterprise
+165,21/11/2024,Basic,North America,42,SMB
+166,07/11/2024,Free,North America,37,SMB
+167,20/11/2024,Enterprise,Europe,57,SMB
+168,06/09/2024,Pro,South America,54,Mid-Market
+169,23/02/2025,Pro,North America,34,SMB
+170,12/08/2024,Basic,Asia,44,Enterprise
+171,12/06/2024,Enterprise,North America,56,SMB
+172,20/08/2024,Free,Europe,47,Enterprise
+173,01/01/2025,Pro,Europe,29,Mid-Market
+174,06/06/2024,Enterprise,Europe,58,Enterprise
+175,27/01/2025,Enterprise,South America,36,Enterprise
+176,06/12/2024,Basic,North America,58,SMB
+177,03/12/2024,Pro,South America,41,SMB
+178,11/07/2024,Pro,South America,45,Enterprise
+179,09/04/2025,Free,Europe,44,SMB
+180,15/03/2025,Pro,Europe,36,Mid-Market
+181,18/08/2024,Free,South America,32,Mid-Market
+182,02/01/2025,Pro,North America,39,SMB
+183,05/07/2024,Basic,Asia,44,Mid-Market
+184,07/06/2024,Pro,South America,23,SMB
+185,03/01/2025,Free,North America,29,Enterprise
+186,03/12/2024,Free,Europe,22,Enterprise
+187,04/11/2024,Basic,Europe,37,Mid-Market
+188,29/12/2024,Pro,North America,55,SMB
+189,25/01/2025,Pro,Asia,41,SMB
+190,31/10/2024,Basic,Europe,53,Mid-Market
+191,04/03/2025,Pro,Europe,27,Enterprise
+192,30/06/2024,Pro,Europe,59,Mid-Market
+193,12/08/2024,Free,North America,38,Enterprise
+194,26/06/2024,Pro,South America,56,SMB
+195,28/01/2025,Pro,Europe,25,Enterprise
+196,18/02/2025,Basic,South America,45,Mid-Market
+197,27/09/2024,Basic,Asia,53,SMB
+198,16/04/2025,Enterprise,Europe,25,Mid-Market
+199,29/10/2024,Free,Europe,56,Mid-Market
+200,23/07/2024,Pro,Asia,52,Enterprise
+201,21/11/2024,Pro,Europe,41,Mid-Market
+202,13/04/2025,Enterprise,South America,40,Enterprise
+203,08/08/2024,Pro,North America,25,SMB
+204,25/05/2024,Free,South America,25,Enterprise
+205,06/04/2025,Enterprise,North America,23,SMB
+206,30/12/2024,Free,North America,49,Enterprise
+207,12/07/2024,Enterprise,South America,30,Mid-Market
+208,25/06/2024,Enterprise,South America,49,Enterprise
+209,21/04/2025,Basic,South America,50,Enterprise
+210,10/09/2024,Free,South America,43,SMB
+211,17/01/2025,Pro,Asia,28,Mid-Market
+212,15/12/2024,Pro,Europe,22,Enterprise
+213,11/03/2025,Free,North America,50,Mid-Market
+214,08/11/2024,Pro,South America,59,Enterprise
+215,04/09/2024,Pro,South America,56,Enterprise
+216,13/01/2025,Free,South America,55,Mid-Market
+217,20/04/2025,Enterprise,Asia,43,Enterprise
+218,24/12/2024,Free,South America,50,Mid-Market
+219,18/01/2025,Enterprise,South America,25,Enterprise
+220,13/02/2025,Pro,South America,21,SMB
+221,05/09/2024,Pro,Europe,39,Mid-Market
+222,19/11/2024,Pro,Asia,47,Enterprise
+223,19/06/2024,Basic,South America,30,Enterprise
+224,16/01/2025,Enterprise,North America,23,SMB
+225,19/02/2025,Basic,North America,34,Mid-Market
+226,23/11/2024,Basic,North America,25,Enterprise
+227,27/10/2024,Free,Asia,49,SMB
+228,25/11/2024,Basic,Asia,57,Enterprise
+229,05/09/2024,Free,North America,21,Mid-Market
+230,17/08/2024,Free,South America,34,Enterprise
+231,08/11/2024,Basic,Asia,30,Enterprise
+232,09/12/2024,Enterprise,North America,27,Enterprise
+233,17/11/2024,Enterprise,North America,45,Enterprise
+234,14/10/2024,Enterprise,South America,24,SMB
+235,03/09/2024,Enterprise,Europe,25,SMB
+236,26/12/2024,Enterprise,Asia,45,Mid-Market
+237,14/06/2024,Basic,South America,23,SMB
+238,23/12/2024,Basic,North America,38,SMB
+239,03/11/2024,Pro,North America,39,Mid-Market
+240,09/03/2025,Enterprise,South America,52,SMB
+241,02/08/2024,Basic,Asia,39,SMB
+242,12/12/2024,Pro,Europe,31,Mid-Market
+243,28/07/2024,Enterprise,Europe,20,Mid-Market
+244,06/02/2025,Free,North America,45,Mid-Market
+245,12/07/2024,Pro,Asia,33,Enterprise
+246,25/08/2024,Basic,Europe,57,Enterprise
+247,10/06/2024,Free,Asia,56,Mid-Market
+248,20/03/2025,Free,Asia,30,Mid-Market
+249,13/08/2024,Free,North America,55,Mid-Market
+250,05/03/2025,Pro,Europe,32,Enterprise
+251,04/03/2025,Basic,South America,22,Enterprise
+252,18/07/2024,Free,North America,52,SMB
+253,26/08/2024,Enterprise,Europe,25,SMB
+254,18/04/2025,Free,Europe,29,Mid-Market
+255,25/05/2024,Free,Europe,24,Enterprise
+256,10/06/2024,Pro,Europe,42,Enterprise
+257,22/09/2024,Pro,Europe,29,Enterprise
+258,04/03/2025,Basic,Asia,21,Mid-Market
+259,14/09/2024,Enterprise,North America,32,SMB
+260,24/06/2024,Pro,Asia,59,Mid-Market
+261,27/09/2024,Free,South America,21,SMB
+262,12/11/2024,Basic,Europe,39,SMB
+263,05/06/2024,Free,North America,20,Mid-Market
+264,28/11/2024,Free,Europe,56,SMB
+265,03/10/2024,Pro,North America,28,SMB
+266,23/01/2025,Basic,Asia,36,Enterprise
+267,12/02/2025,Enterprise,North America,28,SMB
+268,20/01/2025,Enterprise,South America,30,Mid-Market
+269,18/04/2025,Pro,South America,34,Mid-Market
+270,26/06/2024,Pro,North America,43,SMB
+271,25/02/2025,Basic,North America,57,Enterprise
+272,02/04/2025,Enterprise,North America,54,Enterprise
+273,28/08/2024,Enterprise,North America,49,SMB
+274,08/11/2024,Enterprise,South America,50,SMB
+275,29/08/2024,Free,Europe,24,Mid-Market
+276,28/12/2024,Enterprise,North America,33,SMB
+277,30/06/2024,Free,North America,30,Enterprise
+278,24/08/2024,Basic,South America,28,SMB
+279,01/03/2025,Free,South America,53,Mid-Market
+280,07/10/2024,Basic,Asia,31,Mid-Market
+281,08/12/2024,Enterprise,North America,54,Mid-Market
+282,28/08/2024,Enterprise,Asia,54,Mid-Market
+283,28/05/2024,Basic,South America,20,Mid-Market
+284,28/03/2025,Pro,South America,59,SMB
+285,10/12/2024,Basic,Europe,41,SMB
+286,10/01/2025,Pro,North America,48,SMB
+287,07/10/2024,Free,Asia,27,SMB
+288,07/11/2024,Free,South America,30,Mid-Market
+289,02/10/2024,Free,South America,56,Enterprise
+290,26/02/2025,Enterprise,Asia,33,SMB
+291,23/05/2024,Free,Europe,49,Enterprise
+292,18/12/2024,Pro,South America,54,SMB
+293,18/07/2024,Free,North America,40,SMB
+294,22/11/2024,Basic,South America,56,Enterprise
+295,19/11/2024,Basic,North America,24,Mid-Market
+296,08/07/2024,Enterprise,Asia,38,SMB
+297,20/02/2025,Basic,North America,33,SMB
+298,21/08/2024,Pro,Asia,45,SMB
+299,18/08/2024,Free,North America,23,Enterprise
+300,24/06/2024,Enterprise,Asia,44,Mid-Market
+301,20/01/2025,Free,North America,44,Enterprise
+302,13/02/2025,Free,Europe,37,Enterprise
+303,03/11/2024,Pro,North America,59,Mid-Market
+304,23/02/2025,Basic,North America,27,Enterprise
+305,24/06/2024,Basic,Europe,58,Mid-Market
+306,10/10/2024,Free,South America,59,SMB
+307,08/07/2024,Enterprise,South America,33,Mid-Market
+308,24/10/2024,Basic,North America,51,SMB
+309,01/08/2024,Enterprise,Europe,57,Enterprise
+310,23/10/2024,Basic,North America,52,Enterprise
+311,06/09/2024,Enterprise,Asia,42,SMB
+312,28/09/2024,Pro,Asia,34,Enterprise
+313,19/02/2025,Enterprise,North America,52,Mid-Market
+314,13/11/2024,Pro,South America,44,SMB
+315,14/01/2025,Pro,South America,36,Enterprise
+316,08/06/2024,Enterprise,North America,52,SMB
+317,30/12/2024,Pro,North America,21,Mid-Market
+318,13/07/2024,Free,Asia,33,Mid-Market
+319,29/10/2024,Pro,South America,59,Enterprise
+320,24/09/2024,Basic,North America,59,Mid-Market
+321,23/07/2024,Enterprise,Asia,58,SMB
+322,23/01/2025,Free,South America,25,Mid-Market
+323,17/08/2024,Enterprise,Europe,25,SMB
+324,14/02/2025,Basic,Asia,22,SMB
+325,28/06/2024,Basic,South America,26,Mid-Market
+326,26/07/2024,Basic,South America,27,Enterprise
+327,31/10/2024,Pro,Asia,34,Mid-Market
+328,04/03/2025,Pro,Europe,48,SMB
+329,16/11/2024,Enterprise,Asia,52,SMB
+330,03/03/2025,Enterprise,South America,49,Mid-Market
+331,04/08/2024,Free,North America,58,Enterprise
+332,11/11/2024,Free,North America,46,Enterprise
+333,16/03/2025,Enterprise,Asia,55,SMB
+334,05/03/2025,Pro,South America,48,SMB
+335,14/04/2025,Basic,North America,57,Enterprise
+336,28/02/2025,Enterprise,South America,52,Mid-Market
+337,19/09/2024,Free,Asia,56,SMB
+338,18/10/2024,Pro,North America,46,SMB
+339,28/03/2025,Enterprise,South America,52,Enterprise
+340,28/08/2024,Enterprise,North America,23,Mid-Market
+341,24/11/2024,Pro,Asia,41,Enterprise
+342,13/10/2024,Enterprise,South America,21,Mid-Market
+343,22/08/2024,Pro,North America,29,Mid-Market
+344,04/04/2025,Basic,Asia,24,Mid-Market
+345,29/03/2025,Pro,North America,29,SMB
+346,07/11/2024,Pro,North America,52,Enterprise
+347,01/07/2024,Pro,Europe,57,Enterprise
+348,22/06/2024,Enterprise,Europe,32,Mid-Market
+349,06/06/2024,Enterprise,Asia,50,SMB
+350,22/11/2024,Pro,Europe,55,SMB
+351,21/06/2024,Enterprise,Asia,43,Enterprise
+352,14/07/2024,Free,Europe,34,SMB
+353,21/02/2025,Free,North America,48,SMB
+354,23/10/2024,Enterprise,Asia,27,Mid-Market
+355,19/01/2025,Enterprise,Asia,24,SMB
+356,18/12/2024,Pro,North America,48,Mid-Market
+357,15/03/2025,Basic,Asia,23,Enterprise
+358,08/07/2024,Enterprise,Asia,31,SMB
+359,02/07/2024,Free,Europe,21,Enterprise
+360,17/12/2024,Pro,Asia,46,Enterprise
+361,03/11/2024,Enterprise,South America,50,SMB
+362,22/08/2024,Free,North America,55,SMB
+363,03/02/2025,Free,Europe,55,Enterprise
+364,10/11/2024,Basic,Europe,45,SMB
+365,10/03/2025,Pro,South America,46,Mid-Market
+366,16/08/2024,Pro,North America,24,Mid-Market
+367,23/01/2025,Basic,North America,39,SMB
+368,24/03/2025,Basic,Europe,30,Enterprise
+369,28/08/2024,Pro,Asia,29,SMB
+370,14/11/2024,Pro,Europe,59,SMB
+371,30/12/2024,Enterprise,North America,57,Enterprise
+372,13/07/2024,Enterprise,South America,25,Enterprise
+373,04/01/2025,Basic,Europe,27,Mid-Market
+374,11/02/2025,Enterprise,North America,42,Enterprise
+375,25/02/2025,Free,Europe,45,Mid-Market
+376,08/08/2024,Enterprise,Asia,31,Enterprise
+377,11/09/2024,Enterprise,Europe,45,SMB
+378,11/11/2024,Free,Europe,32,Mid-Market
+379,17/12/2024,Basic,North America,59,Mid-Market
+380,01/06/2024,Free,North America,37,Mid-Market
+381,16/03/2025,Enterprise,North America,44,SMB
+382,20/12/2024,Basic,Europe,52,SMB
+383,24/01/2025,Enterprise,Asia,59,SMB
+384,30/09/2024,Free,South America,31,SMB
+385,14/02/2025,Free,South America,55,SMB
+386,14/03/2025,Enterprise,North America,23,Mid-Market
+387,11/01/2025,Pro,North America,24,SMB
+388,25/03/2025,Pro,Europe,56,Mid-Market
+389,28/05/2024,Free,South America,27,SMB
+390,20/01/2025,Free,North America,47,Enterprise
+391,10/04/2025,Pro,Asia,50,Mid-Market
+392,02/04/2025,Pro,Asia,28,Enterprise
+393,21/10/2024,Enterprise,North America,48,Mid-Market
+394,01/06/2024,Enterprise,North America,33,Enterprise
+395,17/12/2024,Pro,South America,59,SMB
+396,02/02/2025,Enterprise,South America,41,SMB
+397,24/01/2025,Enterprise,Europe,30,SMB
+398,29/06/2024,Basic,South America,42,Mid-Market
+399,30/05/2024,Enterprise,Asia,20,Enterprise
+400,06/08/2024,Free,Asia,56,SMB
+401,19/12/2024,Enterprise,North America,40,Enterprise
+402,20/01/2025,Enterprise,South America,45,Enterprise
+403,20/12/2024,Pro,Europe,55,SMB
+404,19/12/2024,Free,Asia,42,SMB
+405,12/10/2024,Enterprise,Asia,20,Enterprise
+406,09/10/2024,Enterprise,Europe,59,SMB
+407,14/06/2024,Basic,Europe,34,SMB
+408,28/02/2025,Enterprise,Asia,40,SMB
+409,03/10/2024,Enterprise,Asia,28,Mid-Market
+410,05/01/2025,Basic,Europe,28,Enterprise
+411,04/10/2024,Pro,Asia,29,Enterprise
+412,10/06/2024,Enterprise,North America,45,Mid-Market
+413,15/06/2024,Basic,North America,54,Enterprise
+414,30/10/2024,Free,Europe,44,SMB
+415,20/06/2024,Pro,South America,45,Enterprise
+416,03/02/2025,Free,Europe,30,SMB
+417,29/03/2025,Free,Europe,57,Mid-Market
+418,17/08/2024,Basic,South America,21,SMB
+419,27/12/2024,Enterprise,South America,26,Enterprise
+420,27/07/2024,Basic,South America,37,Enterprise
+421,19/06/2024,Basic,North America,46,Enterprise
+422,16/06/2024,Basic,Asia,53,Mid-Market
+423,16/12/2024,Basic,North America,46,Mid-Market
+424,04/02/2025,Pro,Asia,36,Enterprise
+425,27/07/2024,Enterprise,North America,43,SMB
+426,07/09/2024,Free,Asia,44,Mid-Market
+427,30/09/2024,Free,North America,26,Enterprise
+428,18/12/2024,Enterprise,South America,25,Enterprise
+429,25/07/2024,Free,Europe,43,Mid-Market
+430,25/08/2024,Enterprise,North America,52,Mid-Market
+431,02/01/2025,Free,Asia,48,Mid-Market
+432,28/08/2024,Basic,South America,41,SMB
+433,13/06/2024,Free,North America,45,SMB
+434,20/02/2025,Enterprise,North America,47,Enterprise
+435,14/12/2024,Enterprise,South America,40,Mid-Market
+436,14/07/2024,Enterprise,North America,26,SMB
+437,06/11/2024,Enterprise,Europe,36,Mid-Market
+438,10/10/2024,Enterprise,North America,39,Enterprise
+439,01/11/2024,Pro,Europe,39,SMB
+440,13/11/2024,Pro,Europe,41,SMB
+441,24/08/2024,Free,South America,47,SMB
+442,18/04/2025,Enterprise,North America,59,Enterprise
+443,25/12/2024,Free,South America,26,Mid-Market
+444,23/03/2025,Enterprise,North America,20,SMB
+445,11/09/2024,Enterprise,North America,51,Enterprise
+446,27/08/2024,Pro,Asia,32,Mid-Market
+447,06/12/2024,Pro,North America,49,Enterprise
+448,20/03/2025,Basic,South America,42,Mid-Market
+449,14/03/2025,Pro,Europe,38,Enterprise
+450,18/09/2024,Basic,North America,51,Mid-Market
+451,24/10/2024,Basic,Asia,49,SMB
+452,18/12/2024,Basic,South America,48,Mid-Market
+453,01/07/2024,Basic,North America,48,Enterprise
+454,21/08/2024,Basic,South America,49,Enterprise
+455,07/02/2025,Free,Asia,35,Mid-Market
+456,25/09/2024,Pro,Asia,59,SMB
+457,15/11/2024,Basic,South America,38,SMB
+458,27/03/2025,Enterprise,North America,37,Mid-Market
+459,13/10/2024,Pro,Europe,20,Mid-Market
+460,29/11/2024,Pro,Asia,33,Enterprise
+461,07/06/2024,Basic,North America,21,SMB
+462,19/03/2025,Free,North America,47,Mid-Market
+463,12/02/2025,Basic,Europe,49,SMB
+464,18/09/2024,Free,Asia,57,Mid-Market
+465,17/01/2025,Enterprise,Asia,23,Mid-Market
+466,19/01/2025,Pro,North America,20,SMB
+467,01/06/2024,Enterprise,North America,27,Mid-Market
+468,23/11/2024,Free,Europe,48,Mid-Market
+469,04/07/2024,Free,Europe,58,Enterprise
+470,24/07/2024,Enterprise,Asia,22,Mid-Market
+471,05/07/2024,Free,South America,51,Mid-Market
+472,29/11/2024,Enterprise,Asia,29,Mid-Market
+473,17/07/2024,Pro,North America,29,Enterprise
+474,19/06/2024,Enterprise,Asia,38,SMB
+475,27/06/2024,Pro,South America,53,Enterprise
+476,14/11/2024,Enterprise,Europe,52,Enterprise
+477,19/06/2024,Free,South America,42,SMB
+478,03/03/2025,Enterprise,South America,47,Enterprise
+479,24/05/2024,Free,South America,51,SMB
+480,01/07/2024,Enterprise,Europe,26,Enterprise
+481,02/03/2025,Enterprise,South America,48,SMB
+482,16/03/2025,Basic,South America,27,Mid-Market
+483,08/10/2024,Free,South America,20,Enterprise
+484,17/10/2024,Basic,North America,22,Enterprise
+485,25/03/2025,Free,South America,43,Enterprise
+486,30/07/2024,Basic,Europe,42,Enterprise
+487,24/01/2025,Pro,South America,27,Mid-Market
+488,20/01/2025,Enterprise,South America,56,Enterprise
+489,13/06/2024,Free,Europe,22,Mid-Market
+490,14/07/2024,Free,South America,52,Mid-Market
+491,03/12/2024,Enterprise,Europe,47,Mid-Market
+492,05/11/2024,Free,South America,27,Mid-Market
+493,21/08/2024,Free,Europe,53,SMB
+494,09/10/2024,Basic,South America,54,SMB
+495,03/07/2024,Free,South America,51,Enterprise
+496,21/04/2025,Pro,North America,43,SMB
+497,29/07/2024,Pro,North America,33,SMB
+498,13/09/2024,Enterprise,South America,51,Enterprise
+499,06/07/2024,Free,South America,35,Enterprise
+500,24/08/2024,Enterprise,Asia,23,Enterprise

@@ -1,0 +1,201 @@
+ticket_id,user_id,issue_type,opened_at,closed_at,resolution_status
+1,180,Login Issue,17/05/2025,18/05/2025,In Progress
+2,429,Payment Failure,07/05/2025,08/05/2025,In Progress
+3,341,Login Issue,08/05/2025,10/05/2025,Pending
+4,349,Payment Failure,02/05/2025,03/05/2025,Pending
+5,20,Bug Report,08/05/2025,10/05/2025,Resolved
+6,255,Bug Report,06/05/2025,06/05/2025,Pending
+7,317,Login Issue,02/05/2025,04/05/2025,Resolved
+8,38,Payment Failure,19/05/2025,20/05/2025,In Progress
+9,148,Login Issue,18/05/2025,19/05/2025,In Progress
+10,498,Payment Failure,06/05/2025,06/05/2025,In Progress
+11,25,Payment Failure,18/05/2025,20/05/2025,Resolved
+12,386,Payment Failure,04/05/2025,06/05/2025,Pending
+13,121,Bug Report,14/05/2025,15/05/2025,In Progress
+14,416,Payment Failure,14/05/2025,15/05/2025,Pending
+15,26,Bug Report,07/05/2025,08/05/2025,Pending
+16,454,Payment Failure,10/05/2025,12/05/2025,In Progress
+17,169,Bug Report,18/05/2025,20/05/2025,Resolved
+18,323,Feature Request,17/05/2025,17/05/2025,Pending
+19,225,Bug Report,17/05/2025,17/05/2025,In Progress
+20,1,Bug Report,20/05/2025,20/05/2025,Pending
+21,307,Login Issue,15/05/2025,17/05/2025,Pending
+22,261,Payment Failure,10/05/2025,13/05/2025,Pending
+23,13,Feature Request,18/05/2025,19/05/2025,Pending
+24,403,Login Issue,02/05/2025,04/05/2025,Pending
+25,396,Payment Failure,13/05/2025,14/05/2025,Resolved
+26,48,Feature Request,19/05/2025,21/05/2025,Resolved
+27,409,Feature Request,01/05/2025,03/05/2025,In Progress
+28,313,Feature Request,17/05/2025,20/05/2025,Resolved
+29,371,Payment Failure,11/05/2025,11/05/2025,Resolved
+30,291,Feature Request,06/05/2025,06/05/2025,Resolved
+31,332,Feature Request,16/05/2025,16/05/2025,Pending
+32,94,Login Issue,20/05/2025,23/05/2025,Pending
+33,261,Bug Report,05/05/2025,06/05/2025,In Progress
+34,482,Payment Failure,17/05/2025,20/05/2025,In Progress
+35,278,Bug Report,01/05/2025,01/05/2025,In Progress
+36,359,Login Issue,20/05/2025,20/05/2025,Pending
+37,205,Bug Report,19/05/2025,21/05/2025,Resolved
+38,185,Feature Request,07/05/2025,07/05/2025,Resolved
+39,175,Feature Request,14/05/2025,14/05/2025,Pending
+40,438,Payment Failure,17/05/2025,18/05/2025,In Progress
+41,387,Payment Failure,13/05/2025,14/05/2025,In Progress
+42,380,Payment Failure,16/05/2025,17/05/2025,In Progress
+43,309,Login Issue,20/05/2025,21/05/2025,Pending
+44,468,Payment Failure,02/05/2025,04/05/2025,In Progress
+45,415,Login Issue,17/05/2025,20/05/2025,In Progress
+46,69,Feature Request,15/05/2025,15/05/2025,Pending
+47,472,Bug Report,04/05/2025,06/05/2025,Resolved
+48,104,Feature Request,08/05/2025,09/05/2025,Pending
+49,246,Feature Request,14/05/2025,15/05/2025,Pending
+50,161,Feature Request,14/05/2025,15/05/2025,Pending
+51,200,Payment Failure,05/05/2025,07/05/2025,Pending
+52,216,Payment Failure,01/05/2025,01/05/2025,Resolved
+53,434,Payment Failure,15/05/2025,15/05/2025,In Progress
+54,212,Bug Report,06/05/2025,06/05/2025,Pending
+55,16,Payment Failure,02/05/2025,02/05/2025,Resolved
+56,498,Login Issue,07/05/2025,09/05/2025,In Progress
+57,372,Feature Request,17/05/2025,19/05/2025,In Progress
+58,332,Bug Report,01/05/2025,03/05/2025,In Progress
+59,205,Bug Report,02/05/2025,04/05/2025,Pending
+60,365,Bug Report,18/05/2025,20/05/2025,Pending
+61,490,Bug Report,10/05/2025,12/05/2025,In Progress
+62,39,Bug Report,18/05/2025,18/05/2025,In Progress
+63,89,Login Issue,03/05/2025,04/05/2025,In Progress
+64,430,Feature Request,11/05/2025,12/05/2025,In Progress
+65,256,Bug Report,06/05/2025,08/05/2025,In Progress
+66,480,Feature Request,09/05/2025,09/05/2025,In Progress
+67,254,Payment Failure,20/05/2025,20/05/2025,Resolved
+68,216,Bug Report,11/05/2025,13/05/2025,In Progress
+69,368,Bug Report,11/05/2025,12/05/2025,Pending
+70,303,Feature Request,19/05/2025,21/05/2025,Pending
+71,172,Bug Report,02/05/2025,03/05/2025,Pending
+72,137,Bug Report,08/05/2025,08/05/2025,In Progress
+73,488,Bug Report,10/05/2025,12/05/2025,Pending
+74,498,Login Issue,14/05/2025,16/05/2025,Resolved
+75,471,Login Issue,19/05/2025,22/05/2025,In Progress
+76,384,Bug Report,15/05/2025,17/05/2025,Pending
+77,178,Login Issue,04/05/2025,06/05/2025,Resolved
+78,77,Payment Failure,14/05/2025,14/05/2025,Resolved
+79,188,Bug Report,04/05/2025,06/05/2025,Pending
+80,480,Payment Failure,05/05/2025,08/05/2025,Resolved
+81,498,Feature Request,01/05/2025,03/05/2025,Pending
+82,15,Payment Failure,07/05/2025,07/05/2025,Resolved
+83,292,Feature Request,11/05/2025,13/05/2025,In Progress
+84,497,Bug Report,20/05/2025,22/05/2025,In Progress
+85,319,Feature Request,17/05/2025,20/05/2025,In Progress
+86,325,Feature Request,14/05/2025,15/05/2025,In Progress
+87,214,Payment Failure,09/05/2025,11/05/2025,In Progress
+88,208,Payment Failure,08/05/2025,10/05/2025,Pending
+89,169,Payment Failure,12/05/2025,14/05/2025,In Progress
+90,330,Bug Report,12/05/2025,13/05/2025,In Progress
+91,280,Bug Report,20/05/2025,23/05/2025,In Progress
+92,466,Payment Failure,10/05/2025,11/05/2025,In Progress
+93,305,Bug Report,04/05/2025,04/05/2025,Resolved
+94,146,Bug Report,15/05/2025,16/05/2025,In Progress
+95,263,Feature Request,03/05/2025,03/05/2025,In Progress
+96,4,Feature Request,06/05/2025,06/05/2025,Pending
+97,90,Payment Failure,04/05/2025,05/05/2025,Resolved
+98,453,Bug Report,04/05/2025,05/05/2025,Pending
+99,60,Feature Request,05/05/2025,06/05/2025,In Progress
+100,311,Login Issue,16/05/2025,19/05/2025,Pending
+101,16,Bug Report,16/05/2025,18/05/2025,Pending
+102,227,Login Issue,05/05/2025,05/05/2025,In Progress
+103,474,Payment Failure,18/05/2025,19/05/2025,Resolved
+104,466,Bug Report,11/05/2025,13/05/2025,Resolved
+105,29,Payment Failure,07/05/2025,09/05/2025,Pending
+106,151,Payment Failure,20/05/2025,22/05/2025,In Progress
+107,245,Payment Failure,03/05/2025,04/05/2025,Pending
+108,270,Payment Failure,16/05/2025,17/05/2025,Pending
+109,79,Payment Failure,16/05/2025,19/05/2025,Pending
+110,433,Bug Report,12/05/2025,13/05/2025,In Progress
+111,289,Login Issue,01/05/2025,03/05/2025,In Progress
+112,153,Bug Report,12/05/2025,12/05/2025,Resolved
+113,277,Bug Report,14/05/2025,17/05/2025,In Progress
+114,401,Bug Report,01/05/2025,02/05/2025,Pending
+115,279,Feature Request,12/05/2025,13/05/2025,Pending
+116,57,Feature Request,06/05/2025,08/05/2025,Resolved
+117,491,Bug Report,07/05/2025,09/05/2025,In Progress
+118,465,Login Issue,17/05/2025,17/05/2025,Pending
+119,186,Bug Report,10/05/2025,11/05/2025,Resolved
+120,398,Payment Failure,01/05/2025,02/05/2025,Resolved
+121,93,Feature Request,06/05/2025,09/05/2025,Pending
+122,276,Feature Request,18/05/2025,20/05/2025,Pending
+123,158,Bug Report,08/05/2025,08/05/2025,In Progress
+124,275,Bug Report,01/05/2025,04/05/2025,Resolved
+125,181,Login Issue,17/05/2025,18/05/2025,Pending
+126,359,Login Issue,08/05/2025,10/05/2025,Resolved
+127,440,Payment Failure,14/05/2025,17/05/2025,In Progress
+128,77,Bug Report,17/05/2025,19/05/2025,Pending
+129,466,Bug Report,07/05/2025,09/05/2025,In Progress
+130,151,Bug Report,13/05/2025,15/05/2025,Resolved
+131,446,Feature Request,20/05/2025,22/05/2025,In Progress
+132,238,Payment Failure,09/05/2025,10/05/2025,In Progress
+133,289,Login Issue,07/05/2025,10/05/2025,Resolved
+134,231,Feature Request,13/05/2025,15/05/2025,In Progress
+135,488,Feature Request,12/05/2025,14/05/2025,Resolved
+136,18,Feature Request,15/05/2025,16/05/2025,Pending
+137,73,Feature Request,11/05/2025,12/05/2025,Resolved
+138,417,Payment Failure,14/05/2025,16/05/2025,Resolved
+139,416,Bug Report,20/05/2025,23/05/2025,Pending
+140,189,Login Issue,12/05/2025,13/05/2025,Resolved
+141,438,Login Issue,06/05/2025,08/05/2025,Pending
+142,17,Feature Request,13/05/2025,15/05/2025,Pending
+143,19,Feature Request,02/05/2025,04/05/2025,Resolved
+144,219,Payment Failure,20/05/2025,21/05/2025,In Progress
+145,326,Feature Request,12/05/2025,14/05/2025,In Progress
+146,483,Login Issue,03/05/2025,05/05/2025,Pending
+147,120,Login Issue,17/05/2025,20/05/2025,In Progress
+148,101,Bug Report,12/05/2025,13/05/2025,In Progress
+149,34,Bug Report,02/05/2025,03/05/2025,Resolved
+150,84,Login Issue,10/05/2025,13/05/2025,Pending
+151,409,Login Issue,07/05/2025,08/05/2025,Pending
+152,196,Payment Failure,17/05/2025,19/05/2025,Resolved
+153,330,Payment Failure,01/05/2025,01/05/2025,In Progress
+154,202,Login Issue,12/05/2025,14/05/2025,Pending
+155,344,Feature Request,02/05/2025,02/05/2025,In Progress
+156,341,Bug Report,04/05/2025,05/05/2025,Pending
+157,11,Login Issue,17/05/2025,20/05/2025,Pending
+158,347,Feature Request,10/05/2025,12/05/2025,Pending
+159,400,Login Issue,20/05/2025,20/05/2025,Pending
+160,218,Bug Report,04/05/2025,06/05/2025,In Progress
+161,445,Bug Report,01/05/2025,04/05/2025,In Progress
+162,253,Payment Failure,15/05/2025,17/05/2025,In Progress
+163,222,Payment Failure,03/05/2025,04/05/2025,In Progress
+164,383,Payment Failure,18/05/2025,19/05/2025,Resolved
+165,369,Payment Failure,03/05/2025,04/05/2025,Pending
+166,80,Bug Report,11/05/2025,14/05/2025,Pending
+167,7,Feature Request,16/05/2025,17/05/2025,Pending
+168,272,Feature Request,18/05/2025,18/05/2025,Resolved
+169,227,Feature Request,20/05/2025,21/05/2025,In Progress
+170,16,Login Issue,04/05/2025,06/05/2025,Pending
+171,424,Payment Failure,20/05/2025,23/05/2025,In Progress
+172,12,Payment Failure,18/05/2025,19/05/2025,In Progress
+173,291,Bug Report,12/05/2025,12/05/2025,Resolved
+174,241,Bug Report,09/05/2025,12/05/2025,Resolved
+175,21,Login Issue,15/05/2025,16/05/2025,In Progress
+176,178,Login Issue,06/05/2025,08/05/2025,Pending
+177,427,Feature Request,16/05/2025,18/05/2025,Pending
+178,228,Bug Report,07/05/2025,08/05/2025,Resolved
+179,496,Payment Failure,18/05/2025,19/05/2025,Resolved
+180,273,Feature Request,08/05/2025,10/05/2025,Resolved
+181,288,Payment Failure,13/05/2025,15/05/2025,Resolved
+182,297,Feature Request,11/05/2025,14/05/2025,Resolved
+183,134,Payment Failure,19/05/2025,20/05/2025,Resolved
+184,472,Login Issue,15/05/2025,15/05/2025,Resolved
+185,283,Feature Request,13/05/2025,16/05/2025,Pending
+186,404,Payment Failure,14/05/2025,14/05/2025,Resolved
+187,153,Payment Failure,16/05/2025,19/05/2025,Resolved
+188,66,Bug Report,10/05/2025,11/05/2025,Pending
+189,137,Feature Request,06/05/2025,08/05/2025,Pending
+190,92,Payment Failure,06/05/2025,07/05/2025,In Progress
+191,437,Bug Report,05/05/2025,07/05/2025,Resolved
+192,317,Payment Failure,12/05/2025,14/05/2025,Resolved
+193,422,Feature Request,17/05/2025,19/05/2025,Resolved
+194,259,Login Issue,05/05/2025,05/05/2025,Resolved
+195,468,Feature Request,04/05/2025,04/05/2025,In Progress
+196,454,Feature Request,01/05/2025,03/05/2025,Pending
+197,103,Payment Failure,17/05/2025,20/05/2025,Pending
+198,481,Payment Failure,12/05/2025,13/05/2025,Resolved
+199,55,Feature Request,10/05/2025,11/05/2025,Resolved
+200,257,Bug Report,17/05/2025,19/05/2025,Resolved

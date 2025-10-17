@@ -1,0 +1,301 @@
+feedback_id,user_id,rating,nps_score,comment,submitted_on
+1,276,3,6,Great!,18/04/2025
+2,50,4,0,Great!,06/04/2025
+3,358,1,1,Great!,22/04/2025
+4,216,3,0,Needs improvement,04/05/2025
+5,394,2,10,Buggy,20/04/2025
+6,416,3,8,Great!,05/04/2025
+7,52,3,8,Buggy,03/04/2025
+8,271,3,6,Needs improvement,22/03/2025
+9,485,1,9,Needs improvement,06/05/2025
+10,84,1,2,Great!,03/05/2025
+11,387,2,4,Great!,30/04/2025
+12,293,5,3,Excellent features,07/05/2025
+13,126,5,6,Buggy,24/03/2025
+14,296,5,8,Great!,09/04/2025
+15,72,2,1,Excellent features,01/05/2025
+16,296,5,7,Buggy,27/04/2025
+17,236,5,8,Great!,21/05/2025
+18,56,3,9,Excellent features,02/04/2025
+19,407,1,9,Excellent features,16/04/2025
+20,360,1,8,Buggy,27/03/2025
+21,395,3,9,Excellent features,01/05/2025
+22,110,3,6,Buggy,21/05/2025
+23,192,3,8,Buggy,24/04/2025
+24,392,1,8,Buggy,22/04/2025
+25,93,5,2,Needs improvement,05/04/2025
+26,350,3,3,Excellent features,09/05/2025
+27,56,2,1,Buggy,21/04/2025
+28,60,3,9,Great!,07/05/2025
+29,138,4,2,Needs improvement,27/03/2025
+30,39,3,10,Needs improvement,14/05/2025
+31,28,1,10,Excellent features,25/03/2025
+32,49,3,4,Buggy,25/04/2025
+33,420,4,4,Excellent features,02/04/2025
+34,125,2,5,Needs improvement,17/04/2025
+35,13,5,6,Buggy,30/04/2025
+36,480,3,6,Great!,10/04/2025
+37,36,4,0,Buggy,23/03/2025
+38,101,4,1,Needs improvement,31/03/2025
+39,282,2,8,Great!,18/05/2025
+40,86,1,9,Buggy,01/05/2025
+41,4,3,1,Great!,13/04/2025
+42,223,4,5,Great!,07/04/2025
+43,338,2,10,Needs improvement,12/04/2025
+44,448,5,10,Great!,23/03/2025
+45,166,4,0,Excellent features,21/05/2025
+46,383,2,2,Needs improvement,29/03/2025
+47,344,1,1,Excellent features,09/05/2025
+48,383,1,2,Great!,02/04/2025
+49,376,4,4,Excellent features,08/05/2025
+50,471,4,10,Buggy,14/05/2025
+51,278,3,9,Great!,06/05/2025
+52,130,2,5,Buggy,08/04/2025
+53,31,4,8,Excellent features,29/03/2025
+54,375,3,10,Buggy,14/04/2025
+55,11,3,9,Great!,10/05/2025
+56,476,4,3,Buggy,17/05/2025
+57,302,1,6,Excellent features,10/04/2025
+58,96,2,5,Excellent features,15/04/2025
+59,190,2,1,Excellent features,31/03/2025
+60,453,1,9,Great!,21/04/2025
+61,192,4,10,Excellent features,02/05/2025
+62,486,2,10,Great!,13/05/2025
+63,266,4,10,Buggy,29/03/2025
+64,424,4,7,Excellent features,29/03/2025
+65,128,3,6,Buggy,31/03/2025
+66,238,1,6,Needs improvement,15/05/2025
+67,408,4,7,Buggy,07/05/2025
+68,355,5,10,Needs improvement,08/05/2025
+69,428,1,0,Buggy,11/04/2025
+70,112,2,0,Great!,17/05/2025
+71,316,3,7,Buggy,01/04/2025
+72,446,2,3,Great!,24/04/2025
+73,343,2,4,Great!,08/05/2025
+74,145,1,7,Excellent features,26/03/2025
+75,65,2,4,Great!,18/04/2025
+76,247,4,9,Needs improvement,01/05/2025
+77,223,2,3,Excellent features,27/04/2025
+78,479,3,5,Excellent features,22/03/2025
+79,490,3,4,Buggy,13/05/2025
+80,313,5,6,Great!,16/05/2025
+81,439,3,9,Great!,22/04/2025
+82,106,2,6,Needs improvement,04/04/2025
+83,181,3,3,Buggy,01/04/2025
+84,184,1,4,Buggy,08/05/2025
+85,226,3,2,Excellent features,07/04/2025
+86,265,4,3,Excellent features,04/05/2025
+87,278,1,3,Excellent features,12/04/2025
+88,397,5,2,Needs improvement,07/05/2025
+89,89,4,9,Needs improvement,25/04/2025
+90,176,2,4,Excellent features,19/05/2025
+91,18,2,4,Buggy,24/04/2025
+92,371,2,10,Needs improvement,26/04/2025
+93,460,4,6,Buggy,06/04/2025
+94,424,4,3,Buggy,23/03/2025
+95,401,4,3,Great!,09/05/2025
+96,399,1,8,Excellent features,27/04/2025
+97,106,1,5,Great!,01/04/2025
+98,271,2,3,Excellent features,30/03/2025
+99,463,3,1,Excellent features,26/03/2025
+100,319,2,5,Buggy,04/05/2025
+101,167,5,1,Excellent features,20/05/2025
+102,13,1,4,Buggy,29/04/2025
+103,337,4,5,Buggy,02/05/2025
+104,32,1,3,Excellent features,24/04/2025
+105,393,4,2,Buggy,02/04/2025
+106,40,5,6,Buggy,02/05/2025
+107,148,5,1,Buggy,28/04/2025
+108,218,1,10,Needs improvement,27/04/2025
+109,219,4,5,Buggy,09/05/2025
+110,469,5,3,Needs improvement,20/05/2025
+111,82,2,5,Needs improvement,14/05/2025
+112,333,2,3,Buggy,06/05/2025
+113,208,4,3,Buggy,19/05/2025
+114,201,1,3,Needs improvement,15/04/2025
+115,447,5,8,Needs improvement,08/04/2025
+116,332,1,6,Buggy,11/05/2025
+117,428,2,2,Buggy,29/03/2025
+118,38,5,2,Excellent features,22/03/2025
+119,211,1,5,Needs improvement,05/05/2025
+120,444,3,5,Needs improvement,29/04/2025
+121,327,4,3,Excellent features,08/04/2025
+122,249,4,8,Needs improvement,02/04/2025
+123,227,3,3,Great!,08/04/2025
+124,48,2,8,Needs improvement,13/05/2025
+125,18,5,3,Excellent features,10/04/2025
+126,400,4,1,Great!,27/03/2025
+127,439,3,1,Buggy,28/04/2025
+128,295,3,4,Excellent features,30/04/2025
+129,196,2,3,Excellent features,25/03/2025
+130,187,2,6,Buggy,13/05/2025
+131,345,1,10,Excellent features,25/04/2025
+132,224,4,4,Needs improvement,29/04/2025
+133,318,1,5,Buggy,10/05/2025
+134,488,3,9,Excellent features,21/05/2025
+135,397,5,3,Buggy,02/05/2025
+136,365,5,1,Buggy,30/04/2025
+137,337,2,9,Buggy,23/03/2025
+138,497,5,8,Great!,30/04/2025
+139,229,5,9,Excellent features,17/04/2025
+140,390,5,6,Great!,21/04/2025
+141,467,3,3,Excellent features,20/04/2025
+142,77,5,2,Needs improvement,18/05/2025
+143,188,5,9,Needs improvement,01/05/2025
+144,346,5,2,Needs improvement,02/04/2025
+145,270,1,8,Excellent features,15/04/2025
+146,95,3,4,Buggy,15/04/2025
+147,310,2,2,Buggy,25/04/2025
+148,132,1,4,Great!,29/04/2025
+149,39,4,1,Great!,07/05/2025
+150,72,3,10,Needs improvement,18/04/2025
+151,281,3,3,Great!,13/04/2025
+152,333,4,9,Excellent features,09/05/2025
+153,160,4,1,Excellent features,21/05/2025
+154,187,4,1,Great!,30/04/2025
+155,486,2,7,Great!,20/05/2025
+156,191,5,0,Great!,13/04/2025
+157,422,3,6,Great!,22/04/2025
+158,120,5,4,Needs improvement,22/03/2025
+159,220,5,10,Needs improvement,06/04/2025
+160,53,4,7,Great!,21/05/2025
+161,222,2,0,Excellent features,01/04/2025
+162,451,1,10,Needs improvement,22/03/2025
+163,412,2,6,Excellent features,06/05/2025
+164,131,5,4,Buggy,04/04/2025
+165,237,2,3,Excellent features,10/05/2025
+166,246,4,6,Great!,25/03/2025
+167,226,1,9,Buggy,05/05/2025
+168,208,4,1,Needs improvement,24/04/2025
+169,406,1,0,Needs improvement,05/05/2025
+170,96,5,0,Buggy,12/05/2025
+171,422,1,10,Excellent features,05/04/2025
+172,200,1,0,Needs improvement,12/05/2025
+173,247,1,4,Great!,07/05/2025
+174,72,2,9,Buggy,17/05/2025
+175,318,2,6,Great!,06/05/2025
+176,185,5,1,Buggy,13/05/2025
+177,6,1,9,Needs improvement,03/05/2025
+178,206,3,7,Excellent features,02/04/2025
+179,32,5,3,Buggy,12/04/2025
+180,99,1,2,Buggy,17/04/2025
+181,394,1,9,Great!,24/03/2025
+182,387,2,10,Needs improvement,03/04/2025
+183,256,5,7,Great!,21/05/2025
+184,187,1,1,Needs improvement,13/04/2025
+185,76,1,10,Great!,10/05/2025
+186,177,5,10,Buggy,07/04/2025
+187,315,3,2,Great!,17/04/2025
+188,287,5,2,Excellent features,19/04/2025
+189,349,5,9,Needs improvement,19/04/2025
+190,255,3,10,Needs improvement,22/03/2025
+191,325,5,0,Buggy,20/05/2025
+192,190,1,5,Needs improvement,06/04/2025
+193,308,5,1,Excellent features,21/04/2025
+194,345,3,0,Great!,30/04/2025
+195,127,4,1,Buggy,14/04/2025
+196,425,5,5,Excellent features,27/03/2025
+197,287,2,3,Needs improvement,09/05/2025
+198,254,1,5,Needs improvement,14/04/2025
+199,213,1,8,Excellent features,02/04/2025
+200,250,2,9,Great!,18/05/2025
+201,84,2,9,Great!,14/05/2025
+202,487,5,7,Buggy,19/05/2025
+203,383,2,0,Needs improvement,04/05/2025
+204,406,4,7,Excellent features,04/04/2025
+205,388,3,8,Great!,31/03/2025
+206,13,2,5,Buggy,09/05/2025
+207,45,2,9,Needs improvement,30/04/2025
+208,127,4,4,Needs improvement,04/05/2025
+209,426,1,5,Buggy,07/05/2025
+210,114,1,5,Buggy,03/04/2025
+211,433,5,8,Great!,23/04/2025
+212,276,4,3,Excellent features,03/04/2025
+213,500,3,1,Needs improvement,27/03/2025
+214,205,3,10,Excellent features,26/04/2025
+215,337,4,10,Needs improvement,13/05/2025
+216,438,3,8,Needs improvement,14/04/2025
+217,420,1,1,Excellent features,19/05/2025
+218,481,3,9,Buggy,26/04/2025
+219,385,3,8,Great!,22/03/2025
+220,399,4,1,Needs improvement,02/04/2025
+221,461,4,7,Buggy,04/05/2025
+222,273,3,8,Needs improvement,02/05/2025
+223,408,2,9,Great!,26/04/2025
+224,58,4,8,Needs improvement,11/05/2025
+225,328,5,9,Great!,13/04/2025
+226,498,5,8,Great!,22/04/2025
+227,219,1,1,Needs improvement,30/04/2025
+228,109,3,3,Needs improvement,30/03/2025
+229,279,2,6,Great!,04/04/2025
+230,174,1,1,Buggy,08/04/2025
+231,328,3,0,Excellent features,12/04/2025
+232,264,4,2,Great!,08/05/2025
+233,315,5,3,Needs improvement,16/04/2025
+234,474,2,7,Needs improvement,29/03/2025
+235,111,5,5,Buggy,18/04/2025
+236,187,4,10,Excellent features,23/04/2025
+237,269,3,1,Great!,14/05/2025
+238,423,4,8,Great!,08/05/2025
+239,229,4,1,Excellent features,29/04/2025
+240,497,5,4,Great!,21/04/2025
+241,156,2,3,Excellent features,06/05/2025
+242,473,4,6,Needs improvement,22/04/2025
+243,189,5,7,Excellent features,17/04/2025
+244,272,2,4,Great!,20/04/2025
+245,375,3,9,Excellent features,17/05/2025
+246,2,3,4,Buggy,25/03/2025
+247,246,1,1,Needs improvement,14/04/2025
+248,210,5,7,Needs improvement,25/03/2025
+249,401,2,1,Excellent features,11/05/2025
+250,286,4,9,Great!,17/04/2025
+251,359,3,5,Buggy,06/05/2025
+252,13,2,7,Needs improvement,29/04/2025
+253,96,5,5,Needs improvement,11/04/2025
+254,498,1,3,Great!,29/03/2025
+255,221,3,3,Great!,04/05/2025
+256,238,2,5,Buggy,21/04/2025
+257,94,2,3,Excellent features,14/04/2025
+258,338,2,7,Great!,22/03/2025
+259,269,5,8,Excellent features,03/04/2025
+260,171,5,0,Buggy,29/04/2025
+261,469,5,3,Excellent features,13/05/2025
+262,94,4,3,Needs improvement,21/05/2025
+263,149,2,1,Excellent features,28/03/2025
+264,112,3,5,Buggy,14/04/2025
+265,55,5,2,Buggy,01/05/2025
+266,337,5,6,Buggy,19/04/2025
+267,424,2,10,Excellent features,20/04/2025
+268,467,5,10,Needs improvement,02/04/2025
+269,116,4,4,Great!,25/04/2025
+270,143,4,3,Needs improvement,28/03/2025
+271,201,5,4,Excellent features,09/04/2025
+272,180,2,7,Excellent features,02/04/2025
+273,202,2,2,Great!,12/04/2025
+274,364,2,6,Excellent features,23/03/2025
+275,479,1,5,Buggy,02/05/2025
+276,53,5,0,Buggy,27/03/2025
+277,471,2,6,Buggy,03/05/2025
+278,384,4,6,Buggy,19/05/2025
+279,180,3,0,Buggy,10/05/2025
+280,414,3,8,Excellent features,05/05/2025
+281,417,2,5,Great!,17/04/2025
+282,313,3,1,Great!,07/05/2025
+283,308,3,4,Buggy,30/03/2025
+284,137,1,10,Excellent features,09/05/2025
+285,182,4,3,Needs improvement,03/04/2025
+286,367,4,6,Needs improvement,19/05/2025
+287,1,1,7,Excellent features,12/05/2025
+288,44,1,10,Buggy,26/04/2025
+289,227,3,10,Great!,11/04/2025
+290,331,5,0,Excellent features,12/04/2025
+291,98,3,4,Needs improvement,07/05/2025
+292,208,1,2,Needs improvement,25/04/2025
+293,265,4,0,Needs improvement,07/04/2025
+294,288,3,2,Buggy,12/05/2025
+295,271,5,5,Needs improvement,21/05/2025
+296,140,3,6,Excellent features,13/05/2025
+297,481,2,7,Excellent features,07/04/2025
+298,237,3,10,Needs improvement,25/03/2025
+299,462,1,3,Excellent features,02/05/2025
+300,441,4,2,Needs improvement,29/04/2025

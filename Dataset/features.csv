@@ -1,0 +1,11 @@
+feature_id,feature_name,category,launch_date
+1,Feature_1,Core,24/10/2022
+2,Feature_2,Core,03/08/2023
+3,Feature_3,Collaboration,18/03/2024
+4,Feature_4,Billing,15/12/2022
+5,Feature_5,Billing,13/03/2024
+6,Feature_6,Analytics,05/11/2024
+7,Feature_7,Collaboration,05/09/2024
+8,Feature_8,Analytics,20/01/2023
+9,Feature_9,Billing,09/04/2023
+10,Feature_10,Analytics,04/04/2023
